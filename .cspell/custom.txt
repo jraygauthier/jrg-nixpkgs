@@ -4,12 +4,14 @@ bcat
 cachix
 colorama
 coreutils
+dbus
 direnv
 distro
 dont
 favalex
 foldl
 gauthier
+grimsteel
 jraygauthier
 justfile
 kessler
