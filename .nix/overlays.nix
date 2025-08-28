@@ -3,4 +3,5 @@ final: prev: {
   markdown-code-runner = final.callPackage ./pkgs/markdown-code-runner { };
   modbus-cli = final.callPackage ./pkgs/modbus-cli { };
   node-bcat = final.callPackage ./pkgs/node-bcat { };
+  pass-secret-service-rust = final.callPackage ./pkgs/pass-secret-service-rust { };
 }

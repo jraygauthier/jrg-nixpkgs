@@ -29,6 +29,7 @@
             inherit markdown-code-runner;
             inherit modbus-cli;
             inherit node-bcat;
+            inherit pass-secret-service-rust;
           }
         );
 
