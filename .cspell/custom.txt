@@ -28,5 +28,6 @@ pyproject
 riscv
 rustc
 setuptools
+simonrupf
 toplevel
 umodbus
