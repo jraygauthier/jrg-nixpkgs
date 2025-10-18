@@ -25,6 +25,7 @@
         myLib.filterSupportedOnSystem pkgs.system (
           with pkgs;
           {
+            inherit convert2json;
             inherit jrg-nixpkgs-hello;
             inherit markdown-code-runner;
             inherit modbus-cli;
